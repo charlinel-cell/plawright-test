@@ -15,75 +15,266 @@ snapshots:
 
   - name: Cannabis & Hemp
     url: /cannabis-and-hemp/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: ZIEL RFX
     url: /ziel-rfx/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Cannabis Remediation
     url: /products/apex-7/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Cannabis Remediation Using Radio Frequency
     url: /technology/radio-frequency/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: ZIEL Business Case
     url: /ziel-business-case/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
+
 
   - name: Resources
     url: /resources/resources-for-cannabis-hemp/
 
   - name: Nuts & Seeds
     url: /nuts-and-seeds/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: APEX 85 
     url: /products/apex-85/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Chia Seed Pasteurization
     url: /products/chia-seed-decontamination-using-radio-frequency/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Fruit Disinfectant
     url: /fruit-disinfectant-dates-and-prunes/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: SENTINEL
     url: /products/sentinel/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Microwave Technology
     url: /technology/microwave-technology/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Processing center
     url: /company-profile/tolling-partners/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Leasing & Financing
     url: /leasing-financing/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: About ZIEL
     url: /company-profile/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Manufacturing Partners
     url: /company-profile/manufacturing-partners/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Press
     url: /media/press/
 
   - name: RFX - FAQ
     url: /faq/rfx-faq/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: APEX 7 - FAQ
     url: /faq/apex-7-faq/
+    
 
   - name: RADIO FREQUENCY
     url: /faq/radio-frequency-mold-remediation-faq/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: MICROBIOLOGY TEST
     url: /faq/microbial-faq/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Glossary of Cannabis
     url: /glossary-cannabis-decontamination-terminology/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Ionizing vs Non-Ionizing Radiation
     url: /ionizing-vs-non-ionizing-radiation-for-cannabis/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: GMP Certification
     url: /gmp-certification-for-cannabis/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Privacy Policy
     url: /privacy-policy/
