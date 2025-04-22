@@ -1,0 +1,11 @@
+{
+	"type": "module",
+	"scripts": {
+		"baseline": "cross-env PERCY_BRANCH=master percy snapshot --config .percy.json snapshots.yml",
+		"snapshot": "cross-env PERCY_BRANCH=local percy snapshot --config .percy.json snapshots.yml"
+	},
+	"devDependencies": {
+		"@percy/cli": "^1.30.9",
+		"cross-env": "^7.0.3"
+	}
+}

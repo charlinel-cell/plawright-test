@@ -1,0 +1,83 @@
+base_url: https://ziele25maint.wpengine.com/
+
+snapshots:
+  - name: Home
+    url: /
+
+  - name: Cannabis & Hemp
+    url: /cannabis-and-hemp/
+
+  - name: ZIEL RFX
+    url: /ziel-rfx/
+
+  - name: Cannabis Remediation
+    url: /products/apex-7/
+
+  - name: Cannabis Remediation Using Radio Frequency
+    url: /technology/radio-frequency/
+
+  - name: ZIEL Business Case
+    url: /ziel-business-case/
+
+  - name: Resources
+    url: /resources/resources-for-cannabis-hemp/
+
+  - name: Nuts & Seeds
+    url: /nuts-and-seeds/
+
+  - name: APEX 85 
+    url: /products/apex-85/
+
+  - name: Chia Seed Pasteurization
+    url: /products/chia-seed-decontamination-using-radio-frequency/
+
+  - name: Fruit Disinfectant
+    url: /fruit-disinfectant-dates-and-prunes/
+
+  - name: SENTINEL
+    url: /products/sentinel/
+
+  - name: Microwave Technology
+    url: /technology/microwave-technology/
+
+  - name: Processing center
+    url: /company-profile/tolling-partners/
+
+  - name: Leasing & Financing
+    url: /leasing-financing/
+
+  - name: About ZIEL
+    url: /company-profile/
+
+  - name: Manufacturing Partners
+    url: /company-profile/manufacturing-partners/
+
+  - name: Press
+    url: /media/press/
+
+  - name: RFX - FAQ
+    url: /faq/rfx-faq/
+
+  - name: APEX 7 - FAQ
+    url: /faq/apex-7-faq/
+
+  - name: RADIO FREQUENCY
+    url: /faq/radio-frequency-mold-remediation-faq/
+
+  - name: MICROBIOLOGY TEST
+    url: /faq/microbial-faq/
+
+  - name: Glossary of Cannabis
+    url: /glossary-cannabis-decontamination-terminology/
+
+  - name: Ionizing vs Non-Ionizing Radiation
+    url: /ionizing-vs-non-ionizing-radiation-for-cannabis/
+
+  - name: GMP Certification
+    url: /gmp-certification-for-cannabis/
+
+  - name: Privacy Policy
+    url: /privacy-policy/
+
+  - name: Terms of Use
+    url: /terms/

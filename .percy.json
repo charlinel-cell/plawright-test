@@ -1,0 +1,32 @@
+{
+  "version": 2,
+  "percy": {
+		"token": "web_9282d6ff14404d276bd1568078173fe1e4f1cb63e62bbb33baf821ef861708bc",
+    "useSystemProxy": false,
+    "skipBaseBuild": false
+  },
+  "snapshot": {
+    "widths": [
+      390,
+      1440
+    ],
+    "minHeight": 1024,
+    "percyCSS": "",
+    "enableJavaScript": true,
+    "cliEnableJavaScript": true,
+    "disableShadowDOM": true,
+    "responsiveSnapshotCapture": false
+  },
+  "discovery": {
+    "allowedHostnames": [],
+    "disallowedHostnames": [],
+    "networkIdleTimeout": 100,
+    "captureMockedServiceWorker": false,
+    "retry": false
+  },
+  "upload": {
+    "files": "**/*.{png,jpg,jpeg}",
+    "ignore": "",
+    "stripExtensions": false
+  }
+}
