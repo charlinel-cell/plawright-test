@@ -1,7 +1,7 @@
 {
   "version": 2,
   "percy": {
-		"token": "web_9282d6ff14404d276bd1568078173fe1e4f1cb63e62bbb33baf821ef861708bc",
+		"token": "web_1932fe841fc430a07c7b86a84ffa1fc371256793cbac721d8e82c8d64e957edc",
     "useSystemProxy": false,
     "skipBaseBuild": false
   },

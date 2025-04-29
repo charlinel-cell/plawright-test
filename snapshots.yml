@@ -76,6 +76,15 @@ snapshots:
 
   - name: Resources
     url: /resources/resources-for-cannabis-hemp/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: Nuts & Seeds
     url: /nuts-and-seeds/
@@ -199,6 +208,15 @@ snapshots:
 
   - name: Press
     url: /media/press/
+    waitForTimeout: 3000
+    execute:
+      beforeSnapshot: |
+        const scrollStep = 500; 
+        const delay = 100; 
+        while (document.documentElement.scrollTop + window.innerHeight < document.documentElement.scrollHeight) {
+          window.scrollBy(0, scrollStep);
+          await new Promise(resolve => setTimeout(resolve, delay));
+          }
 
   - name: RFX - FAQ
     url: /faq/rfx-faq/
